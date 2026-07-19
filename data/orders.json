@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Test",
+    "email": "",
+    "phone": "0812",
+    "service": "Website",
+    "budget": "",
+    "deadline": "",
+    "details": "test",
+    "createdAt": "2026-07-16T10:19:42Z"
+  },
+  {
+    "id": 2,
+    "name": "Test",
+    "email": "",
+    "phone": "0812",
+    "service": "Website",
+    "budget": "",
+    "deadline": "",
+    "details": "test",
+    "createdAt": "2026-07-16T10:40:32Z"
+  },
+  {
+    "id": 3,
+    "name": "aditya",
+    "email": "pratamahome0@gmail.com",
+    "phone": "087786947987",
+    "service": "Editing",
+    "budget": "1000",
+    "deadline": "7 hari",
+    "details": "cari editor",
+    "createdAt": "2026-07-16T10:41:54Z"
+  }
+]

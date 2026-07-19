@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pemesanan | Pratama Digital</title>
+    <meta
+      name="description"
+      content="Halaman pemesanan layanan digital untuk editing, website, aplikasi, dan branding."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="logo" href="index.html">Pratama Digital</a>
+        <nav class="nav-links">
+          <a href="index.html">Beranda</a>
+          <a href="services.html">Layanan</a>
+          <a href="booking.html">Pemesanan</a>
+          <a href="index.html#contact">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="container booking-page">
+        <div class="section-title">
+          <h2>Form Pemesanan</h2>
+          <p>Isi detail kebutuhan Anda, lalu kami akan lanjutkan melalui WhatsApp.</p>
+        </div>
+
+        <div class="order-card">
+          <form id="order-form" class="order-form">
+            <div class="form-grid">
+              <div class="field-group">
+                <label for="name">Nama lengkap</label>
+                <input id="name" name="name" type="text" placeholder="Nama Anda" required />
+              </div>
+
+              <div class="field-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="email@contoh.com" required />
+              </div>
+
+              <div class="field-group">
+                <label for="phone">Nomor WhatsApp</label>
+                <input id="phone" name="phone" type="tel" placeholder="08xxxxxxxxxx" required />
+              </div>
+
+              <div class="field-group">
+                <label for="service">Jenis layanan</label>
+                <select id="service" name="service" required>
+                  <option value="">Pilih layanan</option>
+                  <option value="Editing">Editing</option>
+                  <option value="Branding">Branding</option>
+                  <option value="Website">Pembuatan Website</option>
+                  <option value="Custom">Custom</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="budget">Budget</label>
+                <input id="budget" name="budget" type="text" placeholder="Contoh: Rp 2.000.000" />
+              </div>
+
+              <div class="field-group">
+                <label for="deadline">Target selesai</label>
+                <input id="deadline" name="deadline" type="text" placeholder="Contoh: 7 hari" />
+              </div>
+            </div>
+
+            <div class="field-group full-width">
+              <label for="details">Detail kebutuhan</label>
+              <textarea
+                id="details"
+                name="details"
+                rows="5"
+                placeholder="Jelaskan kebutuhan Anda secara singkat..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Kirim Pemesanan</button>
+              <p id="form-status" class="form-status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">© 2026 Pratama Digital. Semua hak dilindungi.</div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
